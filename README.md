@@ -4,14 +4,18 @@ It is a self-contained extract of the code used for large 2D Fermi-Hubbard simul
 doublon-stripe quench needs.
 
 ## Usage
-DiracPropagation.jl builds on [PauliPropagation.jl](https://github.com/SparqleSim/PauliPropagation.jl) (0.9).
-To use it from another project, run in Julia's REPL
+DiracPropagation.jl builds on [PauliPropagation.jl](https://github.com/SparqleSim/PauliPropagation.jl) (0.9.2).
+To install it, use the following commands in Julia's REPL:
 ```julia
 using Pkg
 Pkg.activate("path/to/project")
-Pkg.develop(path="path/to/DiracPropagation")
+Pkg.add(url="https://github.com/MatteDAnna/DiracPropagation.jl")
 ```
-and then
+or
+```julia
+Pkg.add(url="https://github.com/MatteDAnna/DiracPropagation.jl", rev="branch_name")
+```
+to install a specific branch `branch_name`. Afterward, include
 ```julia
 using DiracPropagation
 using PauliPropagation
